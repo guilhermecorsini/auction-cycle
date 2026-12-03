@@ -1,7 +1,7 @@
 """Singapura: taxas de referência (MAS, 2/5/10 anos, média de compra dos dealers) e leilões de SGS."""
 import glob, io, pandas as pd
 partes = []
-for a in sorted(glob.glob('dados/sg/sgs_20*.csv')):
+for a in sorted(glob.glob('sgs_20*.csv')):
     L = open(a).read().splitlines(); i = [k for k, l in enumerate(L) if l.startswith(',,,')][0]
     d = pd.read_csv(io.StringIO('\n'.join(L[i + 1:])), header=None)
     d = d[pd.to_numeric(d[2], errors='coerce').notna()].copy(); d[0] = pd.to_numeric(d[0], errors='coerce').ffill(); d[1] = d[1].ffill()
@@ -10,7 +10,7 @@ for a in sorted(glob.glob('dados/sg/sgs_20*.csv')):
 y = pd.concat(partes).apply(pd.to_numeric, errors='coerce'); y = y[~y.index.duplicated()].sort_index()
 sg = pd.DataFrame({'nom_curto': y[3], 'nom_medio': y[4], 'nom_longo': y[5]}).dropna(how='all')
 sg = sg[sg.index >= '2010-01-01']
-L = open('dados/sg/leiloes.csv').read().splitlines(); i = [k for k, l in enumerate(L) if l.startswith('Issue Code')][0]
+L = open('leiloes.csv').read().splitlines(); i = [k for k, l in enumerate(L) if l.startswith('Issue Code')][0]
 l = pd.read_csv(io.StringIO('\n'.join(L[i:])))
 datas = set(pd.to_datetime(l['Auction Date'], dayfirst=True))
 sg['leilao_nom'] = sg.index.isin(datas).astype(int)

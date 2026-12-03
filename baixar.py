@@ -2,8 +2,8 @@
 
 Os arquivos que não podem ser baixados por script (formulários do Banco de México e da
 Autoridade Monetária de Singapura, planilhas do Tesouro sul-africano, do Ministério das
-Finanças do Japão e da agência alemã de dívida) já estão na pasta dados/, com a origem
-descrita em dados/FONTES.md.
+Finanças do Japão e da agência alemã de dívida) já estão no repositório, com a origem
+descrita em FONTES.md.
 """
 import io, json, os, zipfile, time
 import requests, pandas as pd

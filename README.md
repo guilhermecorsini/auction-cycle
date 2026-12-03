@@ -1,6 +1,7 @@
 # The Breakable Cycle / O ciclo evitável
 
 Replication code for *The Breakable Cycle: One-Sided Offerings and Double Auctions* (Guilherme Corsini, 2026).
+
 Código de replicação de *O ciclo evitável: ofertas de lado único e leilões duplos* (Guilherme Corsini, 2026).
 
 [English](#english) · [Português](#português)
@@ -11,21 +12,24 @@ Código de replicação de *O ciclo evitável: ofertas de lado único e leilões
 
 The code measures the offering cycle around government bond auctions in ten countries (Brazil, the United States, the United Kingdom, Germany, Canada, Mexico, Japan, Spain, Singapore and South Africa), from 2010 to 2026, using only data that are free and require no registration.
 
-### Structure
+### Files
 
-| Folder | Content |
+All files sit in the root folder, so the repository can be downloaded and run as is.
+
+| Files | Content |
 |---|---|
-| `brasil/` | Brazil: Selic trades (Central Bank), B3 reference curves, Treasury auction history. Builds `base_dur_di.pkl` and the cost per basis point. |
-| `paises/` | The other nine countries: `baixar.py` downloads the data, `montar_*.py` build one daily base per country, `ciclo.py` runs the event study for all sixteen segments. |
-| `paises/dados/` | Files that cannot be downloaded by script, with their origin in `FONTES.md`. |
-| `resultados/` | `tabela3.csv` (Table 3 of the paper) and `resultados_ciclo.csv` (all segments, three maturities, windows of one to three days, all auctions, auctions after rising yields and a placebo). |
+| `01_baixar_dados.py` to `08_resultados.py`, `curva_selic.py`, `duration.py`, `base_dur.py`, `montar_base.py`, `spread_di.py` | Brazil: Selic trades (Central Bank), B3 reference curves and Treasury auction history; build `base_dur_di.pkl` and the cost per basis point. |
+| `baixar.py` | Downloads the data of the other nine countries from the official sources into `dados/`. |
+| `montar_*.py` | Build one daily base per country. |
+| `ciclo.py` | Runs the event study for all sixteen segments. |
+| `tabela3.csv`, `resultados_ciclo.csv` | Table 3 of the paper, and all segments at three maturities, with windows of one to three days, all auctions, auctions after rising yields and a placebo. |
+| `vetor.csv`, `udi.csv`, `subastas.csv`, `sgs_20*.csv`, `leiloes.csv`, `Fixed-rate bond auctions - *.xls(x)`, `jgb_auc.xls`, `emissoes.xlsx`, `linkers_yield.csv` | Files that cannot be downloaded by script; their origin is in `FONTES.md`. |
 
 ### How to run
 
 ```
 pip install -r requirements.txt
-cd brasil && ./rodar_tudo.sh && cd ..      # 10 to 30 minutes
-cd paises && ./rodar_tudo.sh               # about 5 minutes
+./rodar_tudo.sh          # 15 to 35 minutes
 ```
 
 ### Method
@@ -50,21 +54,24 @@ The author is a co-founder of Exe Auctions; see the conflict-of-interest note in
 
 O código mede o ciclo de emissão em torno dos leilões de títulos públicos em dez países (Brasil, Estados Unidos, Reino Unido, Alemanha, Canadá, México, Japão, Espanha, Singapura e África do Sul), de 2010 a 2026, usando apenas dados gratuitos e sem cadastro.
 
-### Estrutura
+### Arquivos
 
-| Pasta | Conteúdo |
+Todos os arquivos ficam na pasta principal, de modo que o repositório pode ser baixado e rodado como está.
+
+| Arquivos | Conteúdo |
 |---|---|
-| `brasil/` | Brasil: negócios no Selic (Banco Central), curvas referenciais da B3, histórico de leilões do Tesouro. Monta `base_dur_di.pkl` e o custo por ponto-base. |
-| `paises/` | Os outros nove países: `baixar.py` baixa os dados, os `montar_*.py` montam uma base diária por país e `ciclo.py` roda o estudo de evento nos dezesseis segmentos. |
-| `paises/dados/` | Arquivos que não podem ser baixados por script, com a origem em `FONTES.md`. |
-| `resultados/` | `tabela3.csv` (Tabela 3 do artigo) e `resultados_ciclo.csv` (todos os segmentos, três vencimentos, janelas de um a três dias, todos os leilões, leilões depois de alta das taxas e placebo). |
+| `01_baixar_dados.py` a `08_resultados.py`, `curva_selic.py`, `duration.py`, `base_dur.py`, `montar_base.py`, `spread_di.py` | Brasil: negócios no Selic (Banco Central), curvas referenciais da B3 e histórico de leilões do Tesouro; montam `base_dur_di.pkl` e o custo por ponto-base. |
+| `baixar.py` | Baixa os dados dos outros nove países das fontes oficiais para `dados/`. |
+| `montar_*.py` | Montam uma base diária por país. |
+| `ciclo.py` | Roda o estudo de evento nos dezesseis segmentos. |
+| `tabela3.csv`, `resultados_ciclo.csv` | Tabela 3 do artigo e todos os segmentos em três vencimentos, com janelas de um a três dias, todos os leilões, leilões depois de alta das taxas e placebo. |
+| `vetor.csv`, `udi.csv`, `subastas.csv`, `sgs_20*.csv`, `leiloes.csv`, `Fixed-rate bond auctions - *.xls(x)`, `jgb_auc.xls`, `emissoes.xlsx`, `linkers_yield.csv` | Arquivos que não podem ser baixados por script; a origem está em `FONTES.md`. |
 
 ### Como rodar
 
 ```
 pip install -r requirements.txt
-cd brasil && ./rodar_tudo.sh && cd ..      # de 10 a 30 minutos
-cd paises && ./rodar_tudo.sh               # cerca de 5 minutos
+./rodar_tudo.sh          # de 15 a 35 minutos
 ```
 
 ### Método

@@ -6,7 +6,7 @@ def serie(c):
 za = pd.DataFrame({'nom_curto': serie('CMJD002A'), 'nom_medio': serie('CMJD003A'), 'nom_longo': serie('CMJD004A')})
 za = za[za.index >= '2010-01-01'].dropna(how='all')
 datas = set()
-for f in glob.glob('dados/za/Fixed-rate*'):
+for f in glob.glob('Fixed-rate*'):
     x = pd.ExcelFile(f)
     for s in x.sheet_names:
         d = pd.read_excel(x, s, header=None)

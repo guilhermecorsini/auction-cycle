@@ -20,8 +20,8 @@ def taxa(preco_limpo, cupom, dias):
     try: return brentq(f, -5, 60)
     except ValueError: return np.nan
 
-v, _ = ler('dados/mx/vetor.csv')
-udi, _ = ler('dados/mx/udi.csv'); udi = udi['SP68257']
+v, _ = ler('vetor.csv')
+udi, _ = ler('udi.csv'); udi = udi['SP68257']
 series = {  # nome: (plazo, preço limpo, cupom, é udibono)
     'nom_curto': ('SF45428', 'SF45450', 'SF45476', False),   # Bonos 3 a 5 anos
     'nom_medio': ('SF45430', 'SF45454', 'SF45478', False),   # Bonos 7 a 10 anos
@@ -39,7 +39,7 @@ for nome, (p, pl, c, ud) in series.items():
     mx[nome] = dy.fillna(0).cumsum().where(y.notna())
 mx = mx[mx.index >= '2010-01-01'].dropna(how='all')
 
-s, tit = ler('dados/mx/subastas.csv')
+s, tit = ler('subastas.csv')
 mont = {c: t for c, t in tit.items() if 'onto asig' in t}
 nom = [c for c, t in mont.items() if 'asa fija' in t]
 rea = [c for c, t in mont.items() if 'Udibono' in t]

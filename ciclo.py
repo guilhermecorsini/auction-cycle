@@ -2,7 +2,7 @@
 
 Antes: soma das variações diárias dos dias -(k-1) a 0; depois: dos dias +1 a +k; ambas
 descontada a variação diária média do período. O artigo usa k = 2 no vencimento intermediário.
-Saídas: resultados/resultados_ciclo.csv (tudo) e resultados/tabela3.csv (tabela do artigo).
+Saídas: resultados_ciclo.csv (tudo) e tabela3.csv (tabela do artigo).
 """
 import os
 import numpy as np, pandas as pd
@@ -40,14 +40,14 @@ def rodar(b, col, flag, k, regime=False, placebo=False):
     return janelas(b, s, ev, drift, k)
 
 bases = []
-br = '../brasil/base_dur_di.pkl'
+br = 'base_dur_di.pkl'
 if os.path.exists(br):
     b = pd.read_pickle(br); b = b[b.index >= '2010-01-01']
     m = {f'di_{t}_{v}': f'{"nom" if t == "pre" else "real"}_{v}' for t in ('pre', 'real') for v in ('curto', 'medio', 'longo')}
     b = b.rename(columns=m).rename(columns={'leilao_prefixado': 'leilao_nom', 'leilao_ntnb': 'leilao_real'})
     bases.append(('Brasil', b))
 else:
-    print('Aviso: rode antes ../brasil/rodar_tudo.sh para incluir o Brasil.')
+    print('Aviso: rode antes a parte do Brasil em rodar_tudo.sh para incluir o Brasil.')
 for pais, arq in (('EUA', 'base_eua.pkl'), ('Reino Unido', 'base_uk.pkl'), ('Alemanha', 'base_de.pkl'), ('Canadá', 'base_ca.pkl'),
                   ('México', 'base_mx.pkl'), ('Japão', 'base_jp.pkl'), ('Espanha', 'base_es.pkl'), ('Singapura', 'base_sg.pkl'), ('África do Sul', 'base_za.pkl')):
     bases.append((pais, pd.read_pickle(arq)))
@@ -67,11 +67,10 @@ for pais, b in bases:
                     linhas.append(dict(pais=pais, tipo=tipo, vencimento=v, k=k, corte=corte, n=na,
                                        antes=ma, t_antes=ta, depois=mc, t_depois=tc))
 r = pd.DataFrame(linhas)
-os.makedirs('../resultados', exist_ok=True)
-r.round(4).to_csv('../resultados/resultados_ciclo.csv', index=False)
+r.round(4).to_csv('resultados_ciclo.csv', index=False)
 
 # Tabela 3 do artigo: vencimento intermediário, dois dias antes e dois depois, todos os leilões
 t = r[(r.vencimento == 'medio') & (r.k == 2) & (r.corte == 'todos')].drop(columns=['vencimento', 'k', 'corte'])
-t.round(2).to_csv('../resultados/tabela3.csv', index=False)
+t.round(2).to_csv('tabela3.csv', index=False)
 pd.set_option('display.width', 200)
 print(t.round(1).to_string(index=False))

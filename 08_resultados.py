@@ -1,5 +1,5 @@
 """Brasil: ciclo das NTN-B e dos prefixados (dois dias antes e dois depois) e custo por ponto-base.
-A Tabela 3 do artigo, com os dez países, sai de ../paises/ciclo.py, que usa a base montada aqui."""
+A Tabela 3 do artigo, com os dez países, sai de ciclo.py, que usa a base montada aqui."""
 import numpy as np, pandas as pd
 from duration import dur
 b = pd.read_pickle('base_dur_di.pkl'); b = b[b.index >= '2010-01-01']
