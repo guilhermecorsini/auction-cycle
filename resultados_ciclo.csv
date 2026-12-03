@@ -1,0 +1,415 @@
+pais,tipo,vencimento,k,corte,n,antes,t_antes,depois,t_depois
+Brasil,prefixado,curto,1,todos,838,0.5211,1.4049,-0.0525,-0.1774
+Brasil,prefixado,curto,1,taxas subindo,264,0.9438,1.1148,-0.1012,-0.1519
+Brasil,prefixado,curto,1,placebo,29,3.2094,0.57,-5.8134,-1.4857
+Brasil,prefixado,curto,2,todos,832,0.3406,0.7379,0.0868,0.1865
+Brasil,prefixado,curto,2,taxas subindo,262,0.4442,0.4408,0.5486,0.5969
+Brasil,prefixado,curto,2,placebo,28,10.5561,1.6657,-10.0664,-1.6616
+Brasil,prefixado,curto,3,todos,822,0.1788,0.311,-0.5135,-0.9943
+Brasil,prefixado,curto,3,taxas subindo,261,-0.6212,-0.5106,-0.7527,-0.6852
+Brasil,prefixado,curto,3,placebo,28,7.1791,1.0139,-18.375,-2.2811
+Brasil,prefixado,medio,1,todos,838,0.8816,1.8912,-0.6209,-1.4115
+Brasil,prefixado,medio,1,taxas subindo,259,1.5061,1.4637,-0.5734,-0.623
+Brasil,prefixado,medio,1,placebo,29,2.2923,0.3458,-8.1898,-1.6309
+Brasil,prefixado,medio,2,todos,832,1.1065,1.7999,-0.398,-0.5639
+Brasil,prefixado,medio,2,taxas subindo,257,1.0125,0.7887,0.6295,0.491
+Brasil,prefixado,medio,2,placebo,28,13.4704,1.3551,-9.9986,-1.4759
+Brasil,prefixado,medio,3,todos,822,0.6937,0.8859,-1.2707,-1.6616
+Brasil,prefixado,medio,3,taxas subindo,256,-0.2608,-0.1659,-0.6944,-0.46
+Brasil,prefixado,medio,3,placebo,28,8.4892,0.8476,-22.0038,-2.3117
+Brasil,prefixado,longo,1,todos,838,0.9591,2.0275,-0.8712,-1.8312
+Brasil,prefixado,longo,1,taxas subindo,265,0.9445,0.8923,-0.2913,-0.3172
+Brasil,prefixado,longo,1,placebo,29,1.48,0.2333,-7.8721,-1.4545
+Brasil,prefixado,longo,2,todos,832,1.1621,1.7946,-0.8537,-1.1479
+Brasil,prefixado,longo,2,taxas subindo,263,0.8434,0.6156,-0.1637,-0.1256
+Brasil,prefixado,longo,2,placebo,28,10.0042,1.0341,-6.8989,-0.9755
+Brasil,prefixado,longo,3,todos,822,1.1052,1.3352,-1.4324,-1.7554
+Brasil,prefixado,longo,3,taxas subindo,262,-0.247,-0.146,-0.8499,-0.5363
+Brasil,prefixado,longo,3,placebo,28,5.5164,0.5765,-17.796,-2.0366
+Brasil,inflação,curto,1,todos,556,-0.2582,-0.6103,-1.7088,-2.8125
+Brasil,inflação,curto,1,taxas subindo,186,-0.675,-0.7119,-3.9428,-2.5058
+Brasil,inflação,curto,1,placebo,281,-1.5829,-3.702,-0.0281,-0.0455
+Brasil,inflação,curto,2,todos,549,1.3719,2.3638,-0.4727,-0.5793
+Brasil,inflação,curto,2,taxas subindo,184,2.0391,1.7354,-2.4431,-2.0607
+Brasil,inflação,curto,2,placebo,273,-1.7128,-2.3384,0.2455,0.2327
+Brasil,inflação,curto,3,todos,547,2.0019,2.2774,-1.2575,-1.3534
+Brasil,inflação,curto,3,taxas subindo,184,2.7027,1.9307,-3.1946,-2.0699
+Brasil,inflação,curto,3,placebo,267,-2.0769,-2.0569,-0.1585,-0.1357
+Brasil,inflação,medio,1,todos,556,1.2192,2.3342,-1.4379,-3.0652
+Brasil,inflação,medio,1,taxas subindo,185,0.7088,1.1048,-2.2342,-3.1831
+Brasil,inflação,medio,1,placebo,281,-1.4779,-3.568,0.5047,0.8145
+Brasil,inflação,medio,2,todos,549,2.5756,3.8368,-1.4186,-2.2362
+Brasil,inflação,medio,2,taxas subindo,183,2.1713,2.2555,-2.8061,-2.9253
+Brasil,inflação,medio,2,placebo,273,-1.3885,-2.0087,0.4223,0.4602
+Brasil,inflação,medio,3,todos,547,2.5867,3.6034,-1.9847,-2.6458
+Brasil,inflação,medio,3,taxas subindo,183,3.131,2.659,-2.9813,-2.39
+Brasil,inflação,medio,3,placebo,267,-2.5956,-2.9729,0.1171,0.1114
+Brasil,inflação,longo,1,todos,556,0.7063,1.1018,-1.088,-2.7548
+Brasil,inflação,longo,1,taxas subindo,183,-1.1519,-0.9903,-1.7945,-2.4155
+Brasil,inflação,longo,1,placebo,281,-1.3206,-3.0196,0.3495,0.6587
+Brasil,inflação,longo,2,todos,549,2.3417,3.1381,-1.2223,-1.8165
+Brasil,inflação,longo,2,taxas subindo,180,0.6238,0.4876,-1.5883,-1.2839
+Brasil,inflação,longo,2,placebo,273,-0.7585,-1.2153,0.5273,0.6235
+Brasil,inflação,longo,3,todos,547,1.6158,2.3343,-1.7205,-2.379
+Brasil,inflação,longo,3,taxas subindo,180,0.9906,0.7299,-1.937,-1.2643
+Brasil,inflação,longo,3,placebo,267,-1.7552,-2.1513,-0.044,-0.0508
+EUA,prefixado,curto,1,todos,1244,0.1082,0.9146,-0.1253,-0.9973
+EUA,prefixado,curto,1,taxas subindo,405,0.0084,0.0321,-0.0343,-0.1239
+EUA,prefixado,curto,1,placebo,408,-0.3383,-1.5173,-0.3107,-1.4714
+EUA,prefixado,curto,2,todos,1244,0.4784,3.0273,-0.3701,-1.9225
+EUA,prefixado,curto,2,taxas subindo,405,0.2259,0.6656,-0.4076,-0.9626
+EUA,prefixado,curto,2,placebo,406,-0.4179,-1.4832,-0.272,-0.8908
+EUA,prefixado,curto,3,todos,1244,0.7469,3.884,-0.4721,-1.9819
+EUA,prefixado,curto,3,taxas subindo,405,0.3127,0.7882,-0.4594,-0.9059
+EUA,prefixado,curto,3,placebo,405,-0.5703,-1.5446,0.1114,0.3054
+EUA,prefixado,medio,1,todos,1244,0.1264,0.8602,-0.0674,-0.4496
+EUA,prefixado,medio,1,taxas subindo,402,-0.1806,-0.5845,-0.2397,-0.7755
+EUA,prefixado,medio,1,placebo,408,-0.4207,-1.5305,-0.3433,-1.3642
+EUA,prefixado,medio,2,todos,1244,0.4306,2.1634,-0.2814,-1.3023
+EUA,prefixado,medio,2,taxas subindo,402,-0.155,-0.3952,-0.6802,-1.5933
+EUA,prefixado,medio,2,placebo,406,-0.6002,-1.6136,-0.3364,-0.925
+EUA,prefixado,medio,3,todos,1244,0.6775,2.7789,-0.4741,-1.8002
+EUA,prefixado,medio,3,taxas subindo,402,-0.2814,-0.5965,-0.7284,-1.4445
+EUA,prefixado,medio,3,placebo,405,-0.7809,-1.7338,-0.0533,-0.1257
+EUA,prefixado,longo,1,todos,1244,0.1005,0.6376,0.0065,0.0417
+EUA,prefixado,longo,1,taxas subindo,416,-0.5947,-1.9167,-0.2285,-0.7573
+EUA,prefixado,longo,1,placebo,408,-0.3319,-1.1969,-0.4575,-1.6635
+EUA,prefixado,longo,2,todos,1244,0.3812,1.7919,-0.1072,-0.4947
+EUA,prefixado,longo,2,taxas subindo,416,-0.5329,-1.3768,-0.6405,-1.5844
+EUA,prefixado,longo,2,placebo,406,-0.4545,-1.1247,-0.5592,-1.4664
+EUA,prefixado,longo,3,todos,1244,0.5687,2.1793,-0.3116,-1.1758
+EUA,prefixado,longo,3,taxas subindo,416,-0.6381,-1.325,-0.9085,-1.8637
+EUA,prefixado,longo,3,placebo,405,-0.641,-1.3304,-0.3277,-0.7407
+EUA,inflação,curto,1,todos,200,0.4811,1.4272,-0.4975,-1.3384
+EUA,inflação,curto,1,taxas subindo,63,0.8857,1.2713,-0.9838,-1.1798
+EUA,inflação,curto,1,placebo,650,-0.1846,-0.8828,0.0822,0.3998
+EUA,inflação,curto,2,todos,200,0.7842,1.3363,-0.4856,-0.8434
+EUA,inflação,curto,2,taxas subindo,63,1.7427,1.4043,-1.5054,-1.0562
+EUA,inflação,curto,2,placebo,650,-0.5459,-1.8326,0.4918,1.7346
+EUA,inflação,curto,3,todos,200,1.2754,1.9732,-1.3133,-1.9592
+EUA,inflação,curto,3,taxas subindo,63,2.8251,1.9959,-2.5686,-1.5957
+EUA,inflação,curto,3,placebo,650,-0.5947,-1.71,0.6013,1.6934
+EUA,inflação,medio,1,todos,200,0.3125,1.0229,-0.8492,-2.2635
+EUA,inflação,medio,1,taxas subindo,62,0.3889,0.6344,-1.1069,-1.1478
+EUA,inflação,medio,1,placebo,650,-0.0644,-0.3286,0.0173,0.0929
+EUA,inflação,medio,2,todos,200,0.5903,1.1859,-1.1747,-2.1654
+EUA,inflação,medio,2,taxas subindo,62,0.2648,0.2378,-2.0897,-1.4456
+EUA,inflação,medio,2,placebo,650,-0.2084,-0.7685,0.3639,1.4746
+EUA,inflação,medio,3,todos,200,0.8594,1.4947,-1.7766,-2.7358
+EUA,inflação,medio,3,taxas subindo,62,0.8793,0.6233,-2.7703,-1.6077
+EUA,inflação,medio,3,placebo,650,-0.15,-0.4656,0.4785,1.5203
+EUA,inflação,longo,1,todos,200,0.2246,0.7539,-0.9495,-2.5204
+EUA,inflação,longo,1,taxas subindo,64,-0.2172,-0.3826,-1.1815,-1.8312
+EUA,inflação,longo,1,placebo,650,0.0628,0.3339,-0.0023,-0.0124
+EUA,inflação,longo,2,todos,200,0.0568,0.1336,-1.1812,-2.0937
+EUA,inflação,longo,2,taxas subindo,64,-1.2171,-1.3692,-1.5443,-1.7079
+EUA,inflação,longo,2,placebo,650,-0.029,-0.1163,0.407,1.6669
+EUA,inflação,longo,3,todos,200,0.2491,0.4726,-1.6109,-2.3957
+EUA,inflação,longo,3,taxas subindo,64,-1.2154,-1.2478,-1.8401,-1.656
+EUA,inflação,longo,3,placebo,650,0.0316,0.1043,0.3629,1.2373
+Reino Unido,prefixado,curto,1,todos,678,-0.0006,-0.0033,-0.2026,-1.0825
+Reino Unido,prefixado,curto,1,taxas subindo,221,0.0047,0.0123,-0.4261,-1.2137
+Reino Unido,prefixado,curto,1,placebo,705,-0.1574,-0.9765,-0.1997,-1.1555
+Reino Unido,prefixado,curto,2,todos,676,0.0208,0.0825,-0.1728,-0.7084
+Reino Unido,prefixado,curto,2,taxas subindo,221,-0.1241,-0.2147,-0.4149,-0.8554
+Reino Unido,prefixado,curto,2,placebo,705,0.0104,0.0454,-0.0416,-0.1523
+Reino Unido,prefixado,curto,3,todos,676,0.27,0.863,-0.1081,-0.3499
+Reino Unido,prefixado,curto,3,taxas subindo,221,-0.0639,-0.0913,-0.419,-0.6356
+Reino Unido,prefixado,curto,3,placebo,705,0.1317,0.4396,0.1699,0.4781
+Reino Unido,prefixado,medio,1,todos,678,-0.0111,-0.0555,-0.0582,-0.2799
+Reino Unido,prefixado,medio,1,taxas subindo,225,0.0623,0.1578,-0.5293,-1.4201
+Reino Unido,prefixado,medio,1,placebo,705,-0.1634,-0.8428,-0.251,-1.2435
+Reino Unido,prefixado,medio,2,todos,676,0.0566,0.2017,-0.0001,-0.0005
+Reino Unido,prefixado,medio,2,taxas subindo,225,-0.0729,-0.129,-0.5327,-1.0426
+Reino Unido,prefixado,medio,2,placebo,705,-0.0244,-0.0909,-0.1704,-0.5561
+Reino Unido,prefixado,medio,3,todos,676,0.362,1.0394,0.1036,0.3029
+Reino Unido,prefixado,medio,3,taxas subindo,225,-0.3373,-0.471,-0.5797,-0.841
+Reino Unido,prefixado,medio,3,placebo,705,0.0351,0.1022,-0.1232,-0.3159
+Reino Unido,prefixado,longo,1,todos,678,-0.1341,-0.6388,0.1341,0.6242
+Reino Unido,prefixado,longo,1,taxas subindo,232,-0.0913,-0.2313,-0.1663,-0.4347
+Reino Unido,prefixado,longo,1,placebo,705,-0.1812,-0.8696,-0.3104,-1.5073
+Reino Unido,prefixado,longo,2,todos,676,-0.0984,-0.3288,0.3489,1.2352
+Reino Unido,prefixado,longo,2,taxas subindo,232,-0.1583,-0.2803,0.2847,0.5557
+Reino Unido,prefixado,longo,2,placebo,705,-0.1158,-0.4154,-0.3526,-1.1774
+Reino Unido,prefixado,longo,3,todos,676,0.2154,0.5838,0.4817,1.3742
+Reino Unido,prefixado,longo,3,taxas subindo,232,-0.6568,-0.9264,0.4123,0.5804
+Reino Unido,prefixado,longo,3,placebo,705,-0.1833,-0.5359,-0.4683,-1.2453
+Reino Unido,inflação,curto,1,todos,222,0.777,2.0137,-0.5816,-1.3201
+Reino Unido,inflação,curto,1,taxas subindo,71,0.7696,0.8411,-2.5673,-2.5471
+Reino Unido,inflação,curto,1,placebo,1774,-0.4474,-3.0828,-0.1441,-0.9796
+Reino Unido,inflação,curto,2,todos,222,1.0475,1.5469,-0.8663,-1.5964
+Reino Unido,inflação,curto,2,taxas subindo,71,2.1136,1.1625,-2.892,-2.3633
+Reino Unido,inflação,curto,2,placebo,1772,-0.6599,-3.1713,0.1474,0.6934
+Reino Unido,inflação,curto,3,todos,222,1.6589,1.9189,-0.7855,-1.148
+Reino Unido,inflação,curto,3,taxas subindo,71,3.3549,1.4262,-2.0857,-1.5033
+Reino Unido,inflação,curto,3,placebo,1771,-0.3265,-1.2839,0.5385,2.0343
+Reino Unido,inflação,medio,1,todos,222,0.7144,1.8485,-0.6595,-1.5986
+Reino Unido,inflação,medio,1,taxas subindo,70,0.705,0.7186,-2.3603,-2.329
+Reino Unido,inflação,medio,1,placebo,1774,-0.2318,-1.8481,-0.0694,-0.5508
+Reino Unido,inflação,medio,2,todos,222,1.3098,1.7744,-1.1056,-2.0502
+Reino Unido,inflação,medio,2,taxas subindo,70,2.2109,1.0392,-2.8671,-2.14
+Reino Unido,inflação,medio,2,placebo,1772,-0.3841,-2.1238,0.0751,0.4128
+Reino Unido,inflação,medio,3,todos,222,1.7636,1.9746,-1.1656,-1.6816
+Reino Unido,inflação,medio,3,taxas subindo,70,3.3519,1.2932,-3.399,-2.0406
+Reino Unido,inflação,medio,3,placebo,1771,-0.2886,-1.2928,0.3008,1.3059
+Reino Unido,inflação,longo,1,todos,222,0.8322,2.0366,-0.9772,-2.0792
+Reino Unido,inflação,longo,1,taxas subindo,69,0.8831,0.7784,-2.9588,-2.2442
+Reino Unido,inflação,longo,1,placebo,1774,-0.111,-0.9829,-0.0568,-0.4991
+Reino Unido,inflação,longo,2,todos,222,1.6878,2.1652,-1.568,-2.5352
+Reino Unido,inflação,longo,2,taxas subindo,69,3.2719,1.4126,-4.2041,-2.4374
+Reino Unido,inflação,longo,2,placebo,1772,-0.1898,-1.1507,0.0207,0.1283
+Reino Unido,inflação,longo,3,todos,222,2.093,2.2398,-1.71,-2.0124
+Reino Unido,inflação,longo,3,taxas subindo,69,3.7735,1.3443,-5.1071,-2.1043
+Reino Unido,inflação,longo,3,placebo,1771,-0.2078,-1.0168,0.2084,1.0098
+Alemanha,prefixado,curto,1,todos,902,0.1673,1.3884,0.1784,1.4865
+Alemanha,prefixado,curto,1,taxas subindo,289,-0.1632,-0.6716,0.1378,0.5379
+Alemanha,prefixado,curto,1,placebo,288,-0.0018,-0.0099,0.0329,0.1807
+Alemanha,prefixado,curto,2,todos,901,0.1275,0.7178,0.0898,0.4842
+Alemanha,prefixado,curto,2,taxas subindo,289,-0.6344,-1.6694,0.2964,0.7003
+Alemanha,prefixado,curto,2,placebo,288,-0.0696,-0.2636,-0.0036,-0.0114
+Alemanha,prefixado,curto,3,todos,900,-0.0512,-0.2355,-0.0612,-0.2568
+Alemanha,prefixado,curto,3,taxas subindo,289,-0.7215,-1.3922,0.0467,0.0795
+Alemanha,prefixado,curto,3,placebo,288,-0.1444,-0.3759,-0.0194,-0.0505
+Alemanha,prefixado,medio,1,todos,902,0.0938,0.6878,0.2235,1.5674
+Alemanha,prefixado,medio,1,taxas subindo,312,0.0486,0.1947,0.4557,1.7207
+Alemanha,prefixado,medio,1,placebo,288,0.087,0.3759,0.1911,0.8711
+Alemanha,prefixado,medio,2,todos,901,0.1024,0.5132,0.0791,0.3727
+Alemanha,prefixado,medio,2,taxas subindo,312,-0.3291,-0.8491,0.3248,0.8015
+Alemanha,prefixado,medio,2,placebo,288,-0.0031,-0.0096,0.1253,0.3444
+Alemanha,prefixado,medio,3,todos,900,-0.0601,-0.2503,-0.0745,-0.289
+Alemanha,prefixado,medio,3,taxas subindo,312,-0.5176,-1.0386,-0.1106,-0.2057
+Alemanha,prefixado,medio,3,placebo,288,-0.1072,-0.2404,0.0942,0.2077
+Alemanha,prefixado,longo,1,todos,902,0.0102,0.0714,0.1987,1.3011
+Alemanha,prefixado,longo,1,taxas subindo,310,-0.0102,-0.0367,0.4349,1.4265
+Alemanha,prefixado,longo,1,placebo,288,0.2199,0.9003,0.2824,1.2533
+Alemanha,prefixado,longo,2,todos,901,0.1336,0.6495,-0.0484,-0.2282
+Alemanha,prefixado,longo,2,taxas subindo,310,-0.2075,-0.5074,0.1667,0.4137
+Alemanha,prefixado,longo,2,placebo,288,0.1656,0.4699,0.2176,0.6032
+Alemanha,prefixado,longo,3,todos,900,0.0473,0.1899,-0.1738,-0.6753
+Alemanha,prefixado,longo,3,taxas subindo,310,-0.3629,-0.7123,-0.1403,-0.2765
+Alemanha,prefixado,longo,3,placebo,288,-0.0416,-0.0894,0.1216,0.2613
+Alemanha,inflação,curto,1,todos,64,-2.0784,-1.9692,2.7724,0.7695
+Alemanha,inflação,curto,1,taxas subindo,17,-2.3781,-1.4092,-3.3693,-1.5306
+Alemanha,inflação,curto,1,placebo,847,-0.2039,-0.8615,0.1996,0.6179
+Alemanha,inflação,curto,2,todos,64,-5.3404,-3.244,3.0146,1.2206
+Alemanha,inflação,curto,2,taxas subindo,17,-5.8386,-2.0091,-2.4974,-1.0048
+Alemanha,inflação,curto,2,placebo,844,-0.3013,-0.8387,0.5471,0.9213
+Alemanha,inflação,curto,3,todos,64,-4.0125,-1.9972,3.5017,1.3078
+Alemanha,inflação,curto,3,taxas subindo,17,-6.5432,-1.1989,-3.0785,-1.0912
+Alemanha,inflação,curto,3,placebo,842,-0.3916,-0.6801,0.352,0.4596
+Alemanha,inflação,medio,1,todos,113,0.7729,1.4562,-0.349,-0.9764
+Alemanha,inflação,medio,1,taxas subindo,37,-0.3454,-0.2701,-0.9139,-1.7975
+Alemanha,inflação,medio,1,placebo,1261,0.0166,0.1493,0.2154,1.8515
+Alemanha,inflação,medio,2,todos,113,0.6481,0.962,0.0028,0.0048
+Alemanha,inflação,medio,2,taxas subindo,37,-1.203,-0.7792,0.1074,0.1322
+Alemanha,inflação,medio,2,placebo,1258,0.0545,0.3272,0.044,0.2564
+Alemanha,inflação,medio,3,todos,112,-0.9855,-1.3036,0.3559,0.4677
+Alemanha,inflação,medio,3,taxas subindo,37,-1.9722,-1.2223,0.4242,0.3146
+Alemanha,inflação,medio,3,placebo,1255,-0.1258,-0.5858,-0.3091,-1.4958
+Alemanha,inflação,longo,1,todos,92,0.9273,1.8773,-0.3281,-0.7638
+Alemanha,inflação,longo,1,taxas subindo,32,-0.5374,-0.5052,-0.0874,-0.1291
+Alemanha,inflação,longo,1,placebo,1082,-0.036,-0.2924,0.0862,0.7006
+Alemanha,inflação,longo,2,todos,92,0.7742,1.1567,-0.2525,-0.3627
+Alemanha,inflação,longo,2,taxas subindo,32,-1.331,-1.1227,0.3815,0.3407
+Alemanha,inflação,longo,2,placebo,1078,0.1547,0.8628,-0.1373,-0.7944
+Alemanha,inflação,longo,3,todos,91,-0.715,-0.9197,0.4531,0.6047
+Alemanha,inflação,longo,3,taxas subindo,32,-2.7528,-2.7055,1.5972,1.3255
+Alemanha,inflação,longo,3,placebo,1075,0.1042,0.4593,-0.393,-1.8641
+Canadá,prefixado,curto,1,todos,745,0.4321,2.8021,-0.1089,-0.6468
+Canadá,prefixado,curto,1,taxas subindo,255,0.6925,2.2176,-0.0918,-0.273
+Canadá,prefixado,curto,1,placebo,402,-0.3456,-1.6863,-0.4178,-2.0673
+Canadá,prefixado,curto,2,todos,745,0.5044,2.2216,-0.0768,-0.313
+Canadá,prefixado,curto,2,taxas subindo,255,0.7654,1.6234,-0.215,-0.4724
+Canadá,prefixado,curto,2,placebo,401,-0.5481,-1.7799,-0.8249,-2.5197
+Canadá,prefixado,curto,3,todos,745,0.4868,1.7844,-0.0555,-0.1957
+Canadá,prefixado,curto,3,taxas subindo,255,0.7834,1.5635,-0.197,-0.3684
+Canadá,prefixado,curto,3,placebo,400,-0.6939,-1.957,-0.9189,-2.259
+Canadá,prefixado,medio,1,todos,745,0.4964,2.7489,-0.1009,-0.547
+Canadá,prefixado,medio,1,taxas subindo,244,0.5239,1.3936,-0.2425,-0.6524
+Canadá,prefixado,medio,1,placebo,402,-0.2791,-1.1486,-0.3313,-1.3602
+Canadá,prefixado,medio,2,todos,745,0.5123,1.9544,-0.1199,-0.448
+Canadá,prefixado,medio,2,taxas subindo,244,0.2363,0.4404,-0.6162,-1.2128
+Canadá,prefixado,medio,2,placebo,401,-0.5096,-1.4018,-0.749,-2.067
+Canadá,prefixado,medio,3,todos,745,0.5429,1.7415,-0.1524,-0.4863
+Canadá,prefixado,medio,3,taxas subindo,244,0.3954,0.7022,-0.7275,-1.2164
+Canadá,prefixado,medio,3,placebo,400,-0.7986,-1.8652,-0.8786,-2.01
+Canadá,prefixado,longo,1,todos,745,0.3648,1.969,-0.0715,-0.4007
+Canadá,prefixado,longo,1,taxas subindo,249,0.3936,1.1217,-0.1767,-0.5148
+Canadá,prefixado,longo,1,placebo,402,-0.1251,-0.5249,-0.247,-1.0221
+Canadá,prefixado,longo,2,todos,745,0.3846,1.4685,-0.1349,-0.5276
+Canadá,prefixado,longo,2,taxas subindo,249,0.1246,0.2451,-0.3172,-0.6788
+Canadá,prefixado,longo,2,placebo,401,-0.2333,-0.664,-0.6647,-1.8489
+Canadá,prefixado,longo,3,todos,745,0.5185,1.6657,-0.064,-0.2105
+Canadá,prefixado,longo,3,taxas subindo,249,0.3295,0.5971,-0.3613,-0.6396
+Canadá,prefixado,longo,3,placebo,400,-0.4021,-0.9665,-0.6946,-1.6036
+Canadá,inflação,longo,1,todos,50,0.1484,0.2194,-0.6516,-1.4043
+Canadá,inflação,longo,1,taxas subindo,21,-0.8426,-0.8197,0.3002,0.3746
+Canadá,inflação,longo,1,placebo,1630,-0.038,-0.3755,-0.1085,-1.1221
+Canadá,inflação,longo,2,todos,50,0.4768,0.5405,-0.6632,-0.9149
+Canadá,inflação,longo,2,taxas subindo,21,-0.59,-0.4003,2.0767,1.7627
+Canadá,inflação,longo,2,placebo,1629,-0.0134,-0.0947,-0.119,-0.8571
+Canadá,inflação,longo,3,todos,50,0.6052,0.6193,-0.5348,-0.5942
+Canadá,inflação,longo,3,taxas subindo,21,-0.2421,-0.1486,2.2817,1.5078
+Canadá,inflação,longo,3,placebo,1628,0.1562,0.9194,0.0186,0.1105
+México,prefixado,curto,1,todos,708,0.6434,2.7346,-0.6832,-2.5261
+México,prefixado,curto,1,taxas subindo,226,0.8825,1.7118,-0.741,-1.2331
+México,prefixado,curto,1,placebo,162,0.4381,1.0435,-1.0512,-2.0814
+México,prefixado,curto,2,todos,708,1.6354,4.776,-1.1777,-2.8547
+México,prefixado,curto,2,taxas subindo,226,1.741,2.428,-1.9926,-2.1363
+México,prefixado,curto,2,placebo,162,1.7326,2.2981,-1.6922,-2.0808
+México,prefixado,curto,3,todos,707,1.2311,2.7772,-1.1039,-2.1929
+México,prefixado,curto,3,taxas subindo,226,1.9933,2.2112,-2.0413,-1.8117
+México,prefixado,curto,3,placebo,162,0.8118,0.8822,-2.6991,-2.506
+México,prefixado,medio,1,todos,712,0.6859,2.8359,-0.7239,-2.7414
+México,prefixado,medio,1,taxas subindo,244,0.5664,1.0901,-0.8647,-1.5721
+México,prefixado,medio,1,placebo,163,0.3106,0.6218,-0.8093,-1.5128
+México,prefixado,medio,2,todos,712,1.4495,4.0432,-1.1207,-2.6712
+México,prefixado,medio,2,taxas subindo,244,1.3398,1.8042,-1.8773,-2.1627
+México,prefixado,medio,2,placebo,163,2.1783,2.6268,-1.6116,-1.811
+México,prefixado,medio,3,todos,712,1.1551,2.5389,-1.1434,-2.2272
+México,prefixado,medio,3,taxas subindo,244,0.9869,0.9978,-2.0213,-1.8845
+México,prefixado,medio,3,placebo,163,1.6394,1.7802,-2.4829,-2.2835
+México,prefixado,longo,1,todos,711,0.911,3.8532,-0.7218,-2.7607
+México,prefixado,longo,1,taxas subindo,236,0.778,1.587,-0.9257,-1.6667
+México,prefixado,longo,1,placebo,163,-0.6494,-1.2067,-0.7239,-1.3346
+México,prefixado,longo,2,todos,711,1.6867,4.7023,-1.1487,-2.8097
+México,prefixado,longo,2,taxas subindo,236,1.8807,2.5099,-1.1551,-1.3699
+México,prefixado,longo,2,placebo,163,1.4874,1.6674,-1.9385,-2.1637
+México,prefixado,longo,3,todos,711,1.3133,2.8594,-1.0879,-2.1621
+México,prefixado,longo,3,taxas subindo,236,1.6675,1.6805,-0.6423,-0.6205
+México,prefixado,longo,3,placebo,163,1.5475,1.5724,-2.7801,-2.5028
+México,inflação,curto,1,todos,710,0.8973,3.8313,-0.6628,-3.3553
+México,inflação,curto,1,taxas subindo,232,0.9646,2.1967,-0.7224,-1.9625
+México,inflação,curto,1,placebo,148,-0.1146,-0.2858,-0.4749,-1.0115
+México,inflação,curto,2,todos,710,1.7601,5.2105,-1.3785,-4.2497
+México,inflação,curto,2,taxas subindo,232,1.4681,2.2507,-1.7934,-3.093
+México,inflação,curto,2,placebo,148,0.3601,0.6684,-0.7374,-0.9177
+México,inflação,curto,3,todos,709,1.2972,3.1453,-1.233,-3.0345
+México,inflação,curto,3,taxas subindo,232,1.2203,1.5442,-1.494,-2.3422
+México,inflação,curto,3,placebo,147,0.1738,0.2413,-1.1553,-1.4309
+México,inflação,medio,1,todos,709,1.3305,6.5829,-0.8682,-4.837
+México,inflação,medio,1,taxas subindo,250,1.5007,3.9642,-0.7986,-2.4563
+México,inflação,medio,1,placebo,147,-0.2198,-0.667,-0.4771,-1.14
+México,inflação,medio,2,todos,709,2.0984,7.4205,-1.5954,-5.5103
+México,inflação,medio,2,taxas subindo,250,2.3284,4.4611,-1.896,-3.5553
+México,inflação,medio,2,placebo,147,0.08,0.1553,-0.6147,-0.9295
+México,inflação,medio,3,todos,708,1.7129,4.9431,-1.6277,-4.579
+México,inflação,medio,3,taxas subindo,250,1.8319,2.8275,-1.7704,-2.6545
+México,inflação,medio,3,placebo,146,0.0398,0.0623,-1.2687,-1.7526
+México,inflação,longo,1,todos,722,0.7311,4.0336,-0.5901,-3.5273
+México,inflação,longo,1,taxas subindo,246,0.95,2.7709,-0.5699,-1.7407
+México,inflação,longo,1,placebo,150,-0.5761,-1.6152,-0.8869,-2.1096
+México,inflação,longo,2,todos,722,1.5351,5.9098,-1.1612,-4.2935
+México,inflação,longo,2,taxas subindo,246,1.852,3.7256,-0.9966,-1.8993
+México,inflação,longo,2,placebo,150,-0.1323,-0.2385,-0.9699,-1.4991
+México,inflação,longo,3,todos,722,1.3501,4.2223,-1.0068,-3.0093
+México,inflação,longo,3,taxas subindo,246,1.5553,2.5229,-0.6888,-1.0415
+México,inflação,longo,3,placebo,150,-0.0695,-0.1093,-1.6935,-2.4913
+Japão,prefixado,curto,1,todos,1098,0.0993,2.84,-0.0904,-2.5421
+Japão,prefixado,curto,1,taxas subindo,359,0.1282,1.7438,-0.0852,-1.119
+Japão,prefixado,curto,1,placebo,46,-0.227,-1.4116,-0.151,-0.3651
+Japão,prefixado,curto,2,todos,1097,0.1578,3.3769,-0.0305,-0.5986
+Japão,prefixado,curto,2,taxas subindo,359,0.2023,1.8648,-0.0018,-0.0161
+Japão,prefixado,curto,2,placebo,46,-0.1628,-0.5064,-0.1497,-0.3342
+Japão,prefixado,curto,3,todos,1097,0.1468,2.4074,-0.054,-0.8835
+Japão,prefixado,curto,3,taxas subindo,359,0.1999,1.4959,-0.0338,-0.2566
+Japão,prefixado,curto,3,placebo,45,-0.6069,-1.5826,-0.3936,-0.7645
+Japão,prefixado,medio,1,todos,1098,0.0997,1.8747,-0.1528,-2.9255
+Japão,prefixado,medio,1,taxas subindo,381,0.0447,0.4168,-0.1044,-0.9495
+Japão,prefixado,medio,1,placebo,46,-0.2559,-0.8828,-0.0863,-0.1733
+Japão,prefixado,medio,2,todos,1097,0.2171,3.1013,-0.0267,-0.3607
+Japão,prefixado,medio,2,taxas subindo,381,0.2424,1.5779,0.0337,0.2253
+Japão,prefixado,medio,2,placebo,46,-0.177,-0.3794,-0.0792,-0.1376
+Japão,prefixado,medio,3,todos,1097,0.2379,2.6568,-0.089,-1.0481
+Japão,prefixado,medio,3,taxas subindo,381,0.2198,1.1523,-0.077,-0.4666
+Japão,prefixado,medio,3,placebo,45,-0.6644,-1.2018,-0.1555,-0.2342
+Japão,prefixado,longo,1,todos,1098,0.0929,1.4432,-0.1799,-2.9542
+Japão,prefixado,longo,1,taxas subindo,378,-0.013,-0.1022,-0.2093,-1.6519
+Japão,prefixado,longo,1,placebo,46,-0.3923,-1.2001,-0.0466,-0.0991
+Japão,prefixado,longo,2,todos,1097,0.2212,2.6005,-0.0177,-0.2037
+Japão,prefixado,longo,2,taxas subindo,378,0.2443,1.3696,-0.1046,-0.598
+Japão,prefixado,longo,2,placebo,46,-0.3737,-0.7634,0.0285,0.0465
+Japão,prefixado,longo,3,todos,1097,0.282,2.6005,-0.038,-0.3721
+Japão,prefixado,longo,3,taxas subindo,378,0.2985,1.3569,-0.1724,-0.831
+Japão,prefixado,longo,3,placebo,45,-0.9763,-1.6234,-0.1496,-0.208
+Espanha,prefixado,curto,1,todos,354,-0.216,-0.4476,-0.8867,-1.6377
+Espanha,prefixado,curto,1,taxas subindo,120,-0.1,-0.0975,-2.0187,-1.7394
+Espanha,prefixado,curto,1,placebo,494,0.0339,0.0714,-0.0427,-0.1139
+Espanha,prefixado,curto,2,todos,352,-0.5901,-0.9001,-1.314,-1.4757
+Espanha,prefixado,curto,2,taxas subindo,119,0.3621,0.2483,-2.8535,-1.4189
+Espanha,prefixado,curto,2,placebo,489,0.1104,0.2028,0.7645,1.3233
+Espanha,prefixado,curto,3,todos,348,-0.6579,-0.828,-0.3188,-0.333
+Espanha,prefixado,curto,3,taxas subindo,119,-0.3362,-0.1841,-0.4657,-0.2149
+Espanha,prefixado,curto,3,placebo,482,0.6345,1.0119,0.6989,1.1453
+Espanha,prefixado,medio,1,todos,358,0.5192,1.1847,-0.9175,-1.4082
+Espanha,prefixado,medio,1,taxas subindo,124,0.1719,0.185,-1.568,-1.5926
+Espanha,prefixado,medio,1,placebo,492,0.0579,0.1786,0.0852,0.2243
+Espanha,prefixado,medio,2,todos,358,-0.3385,-0.5439,-1.3059,-1.8304
+Espanha,prefixado,medio,2,taxas subindo,124,0.3108,0.2439,-1.109,-0.7434
+Espanha,prefixado,medio,2,placebo,490,0.3149,0.6867,0.2026,0.3744
+Espanha,prefixado,medio,3,todos,350,0.3703,0.4977,-1.1443,-1.3953
+Espanha,prefixado,medio,3,taxas subindo,124,0.5464,0.354,-0.1914,-0.1056
+Espanha,prefixado,medio,3,placebo,484,0.3694,0.6411,0.6988,1.1362
+Espanha,prefixado,longo,1,todos,360,0.879,2.2565,-0.8971,-2.264
+Espanha,prefixado,longo,1,taxas subindo,122,0.9405,1.0682,-0.8021,-0.9197
+Espanha,prefixado,longo,1,placebo,501,-0.0545,-0.1962,-0.046,-0.1638
+Espanha,prefixado,longo,2,todos,360,0.2314,0.4205,-1.245,-2.0617
+Espanha,prefixado,longo,2,taxas subindo,122,0.5802,0.4628,-1.6059,-1.1773
+Espanha,prefixado,longo,2,placebo,500,0.3058,0.7676,0.5725,1.2462
+Espanha,prefixado,longo,3,todos,357,0.1189,0.1711,-1.243,-1.7522
+Espanha,prefixado,longo,3,taxas subindo,122,0.7428,0.4727,-1.031,-0.6254
+Espanha,prefixado,longo,3,placebo,497,0.303,0.6228,0.3452,0.6761
+Singapura,prefixado,curto,1,todos,119,0.9605,3.2546,0.0025,0.0114
+Singapura,prefixado,curto,1,taxas subindo,37,0.5456,1.0368,-0.7787,-1.6595
+Singapura,prefixado,curto,1,placebo,3410,-0.005,-0.0988,0.012,0.2383
+Singapura,prefixado,curto,2,todos,119,1.2487,3.113,-0.7429,-1.9462
+Singapura,prefixado,curto,2,taxas subindo,37,1.2264,1.421,-1.8817,-1.9361
+Singapura,prefixado,curto,2,placebo,3408,-0.0352,-0.4589,0.0461,0.6028
+Singapura,prefixado,curto,3,todos,119,1.1672,2.343,-1.0513,-2.1657
+Singapura,prefixado,curto,3,taxas subindo,37,1.5828,1.649,-2.282,-1.9673
+Singapura,prefixado,curto,3,placebo,3406,-0.1118,-1.149,0.1122,1.1644
+Singapura,prefixado,medio,1,todos,119,1.6299,3.5337,-0.3197,-0.9059
+Singapura,prefixado,medio,1,taxas subindo,41,1.8906,1.8472,-0.5484,-0.7411
+Singapura,prefixado,medio,1,placebo,3410,0.0312,0.4709,0.0708,1.0796
+Singapura,prefixado,medio,2,todos,119,1.4278,2.3962,-1.984,-3.8756
+Singapura,prefixado,medio,2,taxas subindo,41,2.0008,1.4241,-2.8285,-2.7702
+Singapura,prefixado,medio,2,placebo,3408,0.0193,0.1966,0.1543,1.5737
+Singapura,prefixado,medio,3,todos,119,1.503,2.1505,-2.5474,-4.4326
+Singapura,prefixado,medio,3,taxas subindo,41,2.867,1.7953,-3.0111,-2.7593
+Singapura,prefixado,medio,3,placebo,3406,-0.0824,-0.6742,0.232,1.91
+Singapura,prefixado,longo,1,todos,129,1.3522,3.3733,-0.2757,-0.7353
+Singapura,prefixado,longo,1,taxas subindo,40,1.816,2.2174,-0.934,-1.3399
+Singapura,prefixado,longo,1,placebo,3340,0.0275,0.3779,0.0413,0.5709
+Singapura,prefixado,longo,2,todos,129,1.5803,3.0435,-1.8616,-4.1114
+Singapura,prefixado,longo,2,taxas subindo,40,1.8321,1.6236,-3.1679,-3.7515
+Singapura,prefixado,longo,2,placebo,3338,0.0419,0.3893,0.0773,0.7192
+Singapura,prefixado,longo,3,todos,129,1.3976,2.1212,-1.9358,-3.5659
+Singapura,prefixado,longo,3,taxas subindo,40,2.7731,2.0568,-2.4769,-2.4276
+Singapura,prefixado,longo,3,placebo,3336,-0.0318,-0.2377,0.1213,0.9111
+África do Sul,prefixado,curto,1,todos,633,0.184,0.6506,-0.5916,-1.4529
+África do Sul,prefixado,curto,1,taxas subindo,217,0.5623,0.8854,-1.1844,-1.4436
+África do Sul,prefixado,curto,1,placebo,52,-0.8678,-1.37,-1.3678,-1.6306
+África do Sul,prefixado,curto,2,todos,633,1.1531,2.3573,-1.0726,-2.0208
+África do Sul,prefixado,curto,2,taxas subindo,217,1.3026,1.2252,-1.5744,-1.4954
+África do Sul,prefixado,curto,2,placebo,52,-1.7164,-1.3596,-0.8703,-0.6935
+África do Sul,prefixado,curto,3,todos,633,1.2672,2.1938,-0.7636,-1.1617
+África do Sul,prefixado,curto,3,taxas subindo,217,2.2741,1.8875,-0.7181,-0.4992
+África do Sul,prefixado,curto,3,placebo,52,-2.3535,-1.7593,-2.7765,-1.9126
+África do Sul,prefixado,medio,1,todos,808,0.3793,1.4607,-0.9278,-2.9626
+África do Sul,prefixado,medio,1,taxas subindo,276,0.5374,0.9983,-1.5387,-2.3173
+África do Sul,prefixado,medio,1,placebo,70,-0.6333,-1.1142,-1.0904,-1.3805
+África do Sul,prefixado,medio,2,todos,808,1.4037,3.0847,-1.2379,-2.6399
+África do Sul,prefixado,medio,2,taxas subindo,276,1.8247,1.7178,-1.5913,-1.7168
+África do Sul,prefixado,medio,2,placebo,69,-1.4153,-1.5157,-1.2558,-1.1033
+África do Sul,prefixado,medio,3,todos,808,1.5558,2.9087,-1.0697,-1.8115
+África do Sul,prefixado,medio,3,taxas subindo,276,2.4485,2.0282,-1.377,-1.1014
+África do Sul,prefixado,medio,3,placebo,69,-2.1736,-1.7093,-1.362,-0.9564
+África do Sul,prefixado,longo,1,todos,808,0.4731,2.0121,-0.7594,-2.3941
+África do Sul,prefixado,longo,1,taxas subindo,276,0.3193,0.6528,-1.7966,-2.7449
+África do Sul,prefixado,longo,1,placebo,70,-1.01,-1.6413,-0.5243,-0.6872
+África do Sul,prefixado,longo,2,todos,808,1.5271,3.9497,-1.3425,-3.0181
+África do Sul,prefixado,longo,2,taxas subindo,276,1.9068,2.3025,-2.1714,-2.3967
+África do Sul,prefixado,longo,2,placebo,69,-1.2668,-1.174,0.4288,0.3801
+África do Sul,prefixado,longo,3,todos,808,1.5841,3.0803,-1.2385,-2.2338
+África do Sul,prefixado,longo,3,taxas subindo,276,2.1014,1.8993,-1.4659,-1.2421
+África do Sul,prefixado,longo,3,placebo,69,-2.3785,-1.967,-0.335,-0.2449

@@ -1,0 +1,16 @@
+pais,tipo,n,antes,t_antes,depois,t_depois
+Brasil,prefixado,832,1.11,1.8,-0.4,-0.56
+Brasil,inflação,549,2.58,3.84,-1.42,-2.24
+EUA,prefixado,1244,0.43,2.16,-0.28,-1.3
+EUA,inflação,200,0.59,1.19,-1.17,-2.17
+Reino Unido,prefixado,676,0.06,0.2,-0.0,-0.0
+Reino Unido,inflação,222,1.31,1.77,-1.11,-2.05
+Alemanha,prefixado,901,0.1,0.51,0.08,0.37
+Alemanha,inflação,113,0.65,0.96,0.0,0.0
+Canadá,prefixado,745,0.51,1.95,-0.12,-0.45
+México,prefixado,712,1.45,4.04,-1.12,-2.67
+México,inflação,709,2.1,7.42,-1.6,-5.51
+Japão,prefixado,1097,0.22,3.1,-0.03,-0.36
+Espanha,prefixado,358,-0.34,-0.54,-1.31,-1.83
+Singapura,prefixado,119,1.43,2.4,-1.98,-3.88
+África do Sul,prefixado,808,1.4,3.08,-1.24,-2.64
